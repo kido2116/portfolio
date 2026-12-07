@@ -167,92 +167,113 @@ where the important content is &amp; helps screen readers.</p>
 
 
     <!-- SKILLS SECTION -->
-    <section id="skills">
+   
+<section id="skills">
     <h2>Skills</h2>
 
-    <div class="skill-container">
+    <div class="skills-grid">
 
-        <div class="skill">
-            <h3>Programming Languages</h3>
-            <ul>
-                <li>C++</li>
-                <li>Java</li>
-            </ul>
+        <!-- BLOCK 1: Skills list -->
+        <div class="skill-container">
+
+            <div class="skill">
+                <h3>Programming Languages</h3>
+                <ul>
+                    <li>C++</li>
+                    <li>Java</li>
+                </ul>
+            </div>
+
+            <div class="skill">
+                <h3>Web Development</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </div>
+
+            <div class="skill">
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Teamwork</li>
+                    <li>Communication</li>
+                    <li>Problem Solving</li>
+                </ul>
+            </div>
+
         </div>
 
-        <div class="skill">
-            <h3>Web Development</h3>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-            </ul>
+        <!-- BLOCK 2: Skill Levels -->
+        <div>
+            <h3>Skill Levels</h3>
+
+            <p>
+                <label for="lvl-html">HTML</label>
+                <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+            </p>
+
+            <p>
+                <label for="lvl-python">Python</label>
+                <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+            </p>
+
+            <p>
+                <label for="lvl-js">JavaScript</label>
+                <meter id="lvl-js" value="0.2" min="0" max="1"
+                low="0.3" high="0.7" optimum="1">20%</meter>
+            </p>
+
+            <p>
+                <label for="lvl-css">CSS</label>
+                <meter id="lvl-css" value="0.5" min="0" max="1">50%</meter>
+            </p>
+
+            <h3>My Skills Chart</h3>
+
+            <canvas id="chart" width="300" height="150">
+                My skills bar chart
+            </canvas>
         </div>
 
-        <div class="skill">
-            <h3>Soft Skills</h3>
-            <ul>
-                <li>Teamwork</li>
-                <li>Communication</li>
-                <li>Problem Solving</li>
-            </ul>
+        <!-- BLOCK 3: Learning Roadmap -->
+        <div>
+            <h3>My Learning Roadmap</h3>
+
+            <ol>
+                <li>Learn HTML</li>
+                <li>Learn CSS</li>
+                <li>Learn JavaScript</li>
+                <li>Learn database management</li>
+                <li>Build and deploy websites</li>
+            </ol>
+        </div>
+
+        <!-- BLOCK 4: Tools I Use -->
+        <div>
+            <h3>Tools I Use</h3>
+
+            <dl>
+                <dt>Visual Studio Code</dt>
+                <dd>A code editor I use to write and edit programs.</dd>
+
+                <dt>Google Chrome</dt>
+                <dd>A web browser I use to test my websites.</dd>
+
+                <dt>Git and GitHub</dt>
+                <dd>Tools I use to track and manage my project versions.</dd>
+            </dl>
         </div>
 
     </div>
 </section>
 
-        
-        <h3>Skill Levels</h3>
-
-<p>
-    <label for="lvl-html">HTML</label>
-    <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-<p>
-    <label for="lvl-python">Python</label>
-    <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-</p>
-
-<p>
-    <label for="lvl-js">JavaScript</label>
-    <meter id="lvl-js" value="0.2" min="0" max="1"
-    low="0.3" high="0.7" optimum="1">20%</meter>
-</p>
-
-<p>
-    <label for="lvl-css">CSS</label>
-    <meter id="lvl-css" value="0.5" min="0" max="1">50%</meter>
-</p>
-<h3>My Skills Chart</h3>
-<canvas id="chart" width="300" height="150">
-    My skills bar chart
-</canvas>
-        <h3>My Learning Roadmap</h3>
-        <ol>
-            <li>Learn HTML</li>
-            <li>Learn CSS</li>
-            <li>Learn JavaScript</li>
-            <li>Learn database management</li>
-            <li>Build and deploy websites</li>
-        </ol>
-
-        <h3>Tools I Use</h3>
-        <dl>
-            <dt>Visual Studio Code</dt>
-            <dd>A code editor I use to write and edit programs.</dd>
-
-            <dt>Google Chrome</dt>
-            <dd>A web browser I use to test my websites.</dd>
-
-            <dt>Git and GitHub</dt>
-            <dd>Tools I use to track and manage my project versions.</dd>
-        </dl>
-    </section>
 
 
     <!-- PROJECTS SECTION -->
     <section id="projects">
         <h2>Projects</h2>
-
+ <div class="project-grid">
         <articleclass="card">
            
 <h3>Guess the Number Game <span class="badge">New</span></h3>
@@ -286,6 +307,8 @@ for i in range(3):
     print("Hello", i)
             </code></pre>
         </article>
+        </div>
+
 
         <p>
             <a href="projects.html">See all my projects</a>
