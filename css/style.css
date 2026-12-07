@@ -538,3 +538,197 @@ a.back-to-top {
 .thanks-box {
     border-radius: var(--radius);
 }
+/* ---------- Lab 26: Responsive design ---------- */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+fieldset {
+    min-width: 0;
+}
+
+select,
+textarea {
+    max-width: 100%;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+/* ---------- Lab 26: Media queries ---------- */
+
+/* Tablet: 900px and below */
+@media (max-width: 900px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Phone: 600px and below */
+@media (max-width: 600px) {
+
+    .header-content {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-text h1,
+    .hero-text .tagline {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .project-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .screenshot {
+        float: none;
+        width: 100%;
+        margin: 0 0 1rem;
+    }
+
+    section,
+    aside {
+        padding: 1rem;
+    }
+
+    nav a {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.8rem;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
+/* ---------- Lab 26: Dark mode ---------- */
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #6ea8ff;
+        --text: #e4e9f0;
+        --muted: #a9b6c6;
+        --bg: #0f1722;
+        --surface: #1b2635;
+        --border: #2c3a4d;
+        --overlay: rgba(15, 23, 34, 0.9);
+        --glow: #3a2e17;
+    }
+
+    mark {
+        color: var(--text);
+    }
+}
+/* ---------- Lab 26: Touchscreen buttons ---------- */
+
+@media (pointer: coarse) {
+    .btn,
+    nav a {
+        min-height: 44px;
+    }
+}
+/* ---------- Lab 27: Transitions and animations ---------- */
+
+/* Smooth button and navigation hover colours */
+.btn,
+nav a {
+    transition: background-color 0.3s ease;
+}
+
+/* Smooth image opacity */
+.card img {
+    transition: opacity 0.3s ease;
+}
+
+/* Smooth card movement and shadow */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Lift cards only on devices that support hovering */
+@media (hover: hover) {
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+}
+/* Fade header text in from below */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-text {
+    animation: fadeUp 0.8s ease-out 0.2s both;
+}
+/* Spin logo once when the page loads */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#logo {
+    animation: spin 1s ease-out;
+}
+/* Gently pulse the New badge */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.badge {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+/* Respect visitors who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+/* Bounce the Top button */
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+#top-button {
+    animation: bounce 1s ease-in-out infinite alternate;
+}
