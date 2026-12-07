@@ -29,44 +29,54 @@ rel="stylesheet">
 </head>
   <body>
 
-   <header>
-    <canvas id="logo" width="120" height="120">
-        Your personal logo
-    </canvas>
+   <header id="top">
 
-    <h1 style="color: green; text-align: center;">
-    Kidest Tesfaye
-    </h1>
+    <div class="header-content">
 
-    <img src="images/profile.jpg"
-         alt="Portrait of Kidist Tesfaye"
-         title="Kidist Tesfaye"
-         width="200"
-         height="200">
+        <h1 style="color: green; text-align: center;">
+            Kidest Tesfaye
+        </h1>
 
-   <p class="tagline">Software Engineering student and aspiring web developer.</p>
-<button type="button" class="btn" onclick="your-existing-code">Hire me</button>
+        <img src="images/profile.jpg"
+             alt="Portrait of Kidist Tesfaye"
+             title="Kidist Tesfaye"
+             width="200"
+             height="200"
+             class="profile-photo">
 
-<dialog id="hireDialog">
-    <h2>Available for internships</h2>
+        <p class="tagline">
+            Software Engineering student and aspiring web developer.
+        </p>
 
-    <p>
-        I am available for internships and freelance web projects
-        from June 2027.
-    </p>
+        <button type="button" class="btn"
+                onclick="document.getElementById('hireDialog').showModal()">
+            Hire me
+        </button>
 
-    <p>
-        <a href="#contact">Send me a message</a>
-        or
-        <a href="files/cv.pdf" download>download my CV</a>.
-    </p>
+        <dialog id="hireDialog">
+            <h2>Available for internships</h2>
 
-    <button type="button"
-    onclick="document.getElementById('hireDialog').close()">
-        Close
-    </button>
-</dialog>
-    <nav>
+            <p>
+                I am available for internships and freelance web projects
+                from June 2027.
+            </p>
+
+            <p>
+                <a href="#contact">Send me a message</a>
+                or
+                <a href="files/cv.pdf" download>download my CV</a>.
+            </p>
+
+            <button type="button"
+                    onclick="document.getElementById('hireDialog').close()">
+                Close
+            </button>
+        </dialog>
+
+    </div>
+
+</header>
+ <nav>
         <a href="#about">About</a> 
         <a href="#skills">Skills</a> 
         <a href="#projects">Projects</a> 
@@ -74,8 +84,13 @@ rel="stylesheet">
         <a href="#contact">Contact</a> 
         <a href="projects.html">All Projects</a>
     </nav>
-
-</header>
+   body > nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+} 
     
 <main>
 
@@ -153,34 +168,45 @@ where the important content is &amp; helps screen readers.</p>
 
     <!-- SKILLS SECTION -->
     <section id="skills">
-        <h2>Skills</h2>
+    <h2>Skills</h2>
 
-        <h3>Programming Languages</h3>
-        <ul>
-            <li>C++</li>
-            <li>Java</li>
-        </ul>
+    <div class="skill-container">
 
-        <h3>Web Development</h3>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-        </ul>
+        <div class="skill">
+            <h3>Programming Languages</h3>
+            <ul>
+                <li>C++</li>
+                <li>Java</li>
+            </ul>
+        </div>
 
-        <h3>Soft Skills</h3>
-        <ul>
-            <li>Teamwork</li>
-            <li>Communication</li>
-            <li>Problem Solving</li>
-        </ul>
+        <div class="skill">
+            <h3>Web Development</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </div>
+
+        <div class="skill">
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Teamwork</li>
+                <li>Communication</li>
+                <li>Problem Solving</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+        
         <h3>Skill Levels</h3>
 
 <p>
     <label for="lvl-html">HTML</label>
     <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-</p>
-
 <p>
     <label for="lvl-python">Python</label>
     <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
@@ -228,8 +254,8 @@ where the important content is &amp; helps screen readers.</p>
         <h2>Projects</h2>
 
         <articleclass="card">
-            <h3>Guess the Number Game</h3>
-
+           
+<h3>Guess the Number Game <span class="badge">New</span></h3>
             <img src="images/guess number.jpg"
                  alt="Screenshot of guess number project"
                  width="400" height="250">
@@ -290,7 +316,9 @@ for i in range(3):
 
     <!-- CONTACT SECTION -->
     <section id="contact">
-        <h2>Contact</h2>
+    <h2>Contact</h2>
+
+    <div class="contact-links">
 
         <p>
             Address:<br>
@@ -300,29 +328,30 @@ for i in range(3):
 
         <p>
             Email:
-            <a href="mailto:kidest.tesfaye@aastu.edu.et">
-                kidest.tesfaye@aastu.edu.et
+            <a href="mailto:your-email@example.com">
+                your-email@example.com
             </a>
         </p>
 
         <p>
             Phone:
-            <a href="tel:+251967031373">+251&nbsp;967&nbsp;031&nbsp;373</a>
-        </p>
-
-        <p>
-            GitHub:
-            <a href="https://github.com/kido2116">
-                kido2116
-            </a>
+            Your phone number
         </p>
 
         <p>
             LinkedIn:
-            <a href="https://www.linkedin.com/">
-                kidest
-            </a>
+            <a href="YOUR-LINKEDIN-URL">My LinkedIn</a>
         </p>
+
+        <p>
+            Download CV:
+            <a href="files/cv.pdf" download>Download CV</a>
+        </p>
+
+    </div>
+</section>
+    
+
         <h3>Where I study</h3>
 
 <iframe
@@ -510,9 +539,11 @@ min="1000" step="500">
           alt="Send me an email">
 </map>
 <footer>
+    <div class="footer-content">
     <p>&copy; 2026 kidest Tesfaye. All rights reserved.</p>
        <p>Last updated: <time datetime="2026-11-03">3 November 2026</time></p> 
-    </p>
+    
+</div> 
 </footer>
 <script>
 const canvas = document.getElementById('logo');
@@ -535,6 +566,7 @@ ctx.textAlign = "center";
 ctx.textBaseline = "middle";
 ctx.fillText("KT", 60, 62);
 </script>
+<a href="#top" class="back-to-top">↑ Top</a>
 
 </body>  
 <script>
